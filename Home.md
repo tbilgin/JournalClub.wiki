@@ -5,11 +5,12 @@ Before asking the question, am I even a human then ☺ let’s discuss what thes
 You can have a look at the latest paper from Eran Segal’s lab, a leading lab in the field: this is the link.
 It’s a perspective paper on how microbiome screening can be used to generate a personalized diet. 
 
- 
-
+ ![Image](https://ars.els-cdn.com/content/image/1-s2.0-S0958166917301441-fx1_lrg.jpg)
 I will mention findings also from other key papers of this group to give you a more complete overview on the topic such as:
-Bread affects clinical parameters and induces gut microbiome associated personal glycemic responses
-Environment dominates over host genetics in shaping human gut microbiata
+[Bread affects clinical parameters and induces gut microbiome associated personal glycemic responses](https://genie.weizmann.ac.il/pubs/2017-korem-cell-june.pdf)
+
+[Environment dominates over host genetics in shaping human gut microbiata](https://www.nature.com/articles/nature25973.pdf?platform=hootsuite)
+
 [Persistent microbiome alterations modulate the rate of post-dieting weight regain](https://genie.weizmann.ac.il/pubs/2016-christoph-nature-november.pdf)
 
 
