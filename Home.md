@@ -15,4 +15,7 @@ I will mention findings also from other key papers of this group to give you a m
 [Persistent microbiome alterations modulate the rate of post-dieting weight regain](https://genie.weizmann.ac.il/pubs/2016-christoph-nature-november.pdf)
 
 
+and here is  [a youtube video](https://www.youtube.com/watch?v=0z03xkwFbw4) from Segal
+
+
 Although away from our research questions, I chose this topic as it is receiving more and more attention lately. Hope it will be interesting for you! 
